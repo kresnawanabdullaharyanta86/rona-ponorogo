@@ -1,22 +1,42 @@
-Rona Ponorogo
+Rona Ponorogo 🌿
 
-Rona Ponorogo adalah aplikasi web rekomendasi destinasi wisata di Kabupaten Ponorogo, Jawa Timur. Aplikasi ini dikembangkan untuk membantu pengguna mengenali berbagai destinasi wisata serta memperoleh rekomendasi tempat wisata berdasarkan preferensi dan kriteria yang diinginkan.
+Jelajahi wisata, temukan cerita, kenali Ponorogo.
 
-Sistem rekomendasi menggunakan metode Revised Evidential Reasoning (ER) untuk mengolah penilaian terhadap sejumlah kriteria dan menghasilkan peringkat alternatif destinasi wisata.
+Rona Ponorogo merupakan platform web yang menyediakan informasi dan rekomendasi destinasi wisata di Kabupaten Ponorogo, Jawa Timur. Platform ini hadir untuk membantu masyarakat maupun wisatawan mengenal potensi pariwisata Ponorogo serta menemukan destinasi yang sesuai dengan preferensi mereka.
 
-✨ Fitur Utama
+Melalui tampilan yang informatif dan sistem rekomendasi berbasis metode Revised Evidential Reasoning (ER), Rona Ponorogo menghadirkan pengalaman menjelajahi wisata yang lebih mudah, terarah, dan personal.
 
-- Jelajahi Destinasi — Menampilkan informasi berbagai destinasi wisata di Kabupaten Ponorogo.
-- Detail Destinasi — Menyediakan informasi deskripsi, kategori, fasilitas, harga tiket, jam operasional, aktivitas, dan alamat.
-- Rekomendasi Wisata — Memberikan rekomendasi destinasi berdasarkan preferensi pengguna.
-- Perhitungan Revised Evidential Reasoning — Mengolah penilaian berdasarkan lima kriteria untuk menghasilkan peringkat rekomendasi.
-- Personalisasi Preferensi — Memungkinkan pengguna menentukan tingkat prioritas setiap kriteria.
-- Autentikasi Pengguna — Mendukung pendaftaran, login, dan pengelolaan akses pengguna.
-- Dashboard Admin — Memungkinkan administrator mengelola data destinasi dan penilaian.
+✨ Fitur
 
-🧮 Kriteria Penilaian
+- Jelajahi Wisata — Temukan berbagai destinasi wisata menarik di Kabupaten Ponorogo.
+- Informasi Destinasi — Kenali setiap tempat wisata melalui deskripsi dan informasi pendukung.
+- Rekomendasi Personal — Dapatkan rekomendasi destinasi berdasarkan preferensi dan prioritas kriteria.
+- Sistem Pemeringkatan — Lihat urutan rekomendasi destinasi berdasarkan hasil pengolahan metode Revised Evidential Reasoning.
+- Pencarian dan Eksplorasi — Memudahkan pengguna menemukan destinasi wisata yang ingin diketahui.
+- Pengelolaan Destinasi — Mendukung pengelolaan informasi wisata agar data tetap terorganisasi.
 
-Sistem rekomendasi menggunakan lima kriteria dengan bobot awal sebagai berikut:
+🏞️ Jelajahi Ponorogo
+
+Rona Ponorogo menghadirkan informasi berbagai destinasi wisata, mulai dari wisata alam, taman rekreasi, hingga wisata budaya dan sejarah.
+
+Beberapa destinasi yang dapat ditemukan antara lain:
+
+- Telaga Ngebel
+- Bukit Soeharto
+- Wengker Park
+- Sumorobangun Flowers
+- Gunung Masjid
+- Air Terjun Selo Kambang
+- Monumen Reog Ponorogo
+- Taman Wisata Ngembag
+- Makam Bathoro Katong
+- Mloko Sewu
+
+🧭 Metode Rekomendasi
+
+Rona Ponorogo menerapkan metode Revised Evidential Reasoning (ER) sebagai pendekatan dalam proses pengambilan keputusan multikriteria.
+
+Rekomendasi mempertimbangkan lima aspek utama:
 
 Kriteria| Bobot
 Aksesibilitas| 25%
@@ -24,101 +44,30 @@ Biaya| 20%
 Fasilitas| 20%
 Keindahan| 20%
 Keamanan| 15%
-Total| 100%
 
-Bobot preferensi dapat disesuaikan melalui masukan pengguna untuk menghasilkan rekomendasi yang lebih sesuai dengan kebutuhan.
+Pengguna dapat menentukan tingkat prioritas kriteria untuk memperoleh hasil rekomendasi yang lebih sesuai dengan kebutuhan.
 
-🏞️ Destinasi Wisata
+💻 Teknologi
 
-Beberapa destinasi yang tersedia dalam sistem:
-
-1. Telaga Ngebel
-2. Bukit Soeharto
-3. Wengker Park
-4. Sumorobangun Flowers
-5. Gunung Masjid
-6. Air Terjun Selo Kambang
-7. Monumen Reog Ponorogo
-8. Taman Wisata Ngembag
-9. Makam Bathoro Katong
-10. Mloko Sewu
-
-🛠️ Teknologi yang Digunakan
-
-Frontend
+Rona Ponorogo dikembangkan menggunakan teknologi web modern:
 
 - React
 - Vite
-- CSS
-
-Backend
-
 - Node.js
 - Express.js
-
-Database
-
 - PostgreSQL
 - Supabase
 
-Metode Sistem Pendukung Keputusan
+🎯 Tujuan
 
-- Revised Evidential Reasoning (ER)
+Rona Ponorogo dikembangkan sebagai upaya pemanfaatan teknologi informasi dalam mendukung pengenalan dan promosi potensi pariwisata daerah.
 
-📁 Struktur Proyek
-
-rona-ponorogo/
-├── client/       # Aplikasi frontend
-├── server/       # REST API dan logika backend
-├── database/     # Struktur dan inisialisasi database
-├── docs/         # Dokumentasi proyek
-├── tests/        # Pengujian
-└── backup-er/    # Cadangan implementasi ER
-
-🚀 Menjalankan Proyek
-
-1. Clone repository
-
-git clone https://github.com/kresnawanabdullaharyanta86/rona-ponorogo.git
-cd rona-ponorogo
-
-2. Instalasi dependencies
-
-npm install --prefix client
-npm install --prefix server
-
-3. Konfigurasi environment
-
-Buat file ".env" pada folder "server" berdasarkan ".env.example" yang tersedia. Sesuaikan konfigurasi database Supabase dan variabel lingkungan lainnya.
-
-Jangan unggah file ".env" yang berisi kredensial atau informasi rahasia ke repository publik.
-
-4. Inisialisasi database
-
-Jalankan script inisialisasi database yang tersedia pada proyek:
-
-npm run db:init --prefix server
-
-Pastikan konfigurasi koneksi database sudah benar sebelum menjalankan perintah tersebut.
-
-5. Menjalankan aplikasi
-
-Jalankan backend:
-
-npm run dev --prefix server
-
-Jalankan frontend pada terminal terpisah:
-
-npm run dev --prefix client
-
-Aplikasi frontend dapat diakses melalui:
-
-http://localhost:5173
-
-🎓 Tujuan Pengembangan
-
-Rona Ponorogo dikembangkan sebagai proyek tugas akhir (skripsi) dengan fokus pada penerapan metode Revised Evidential Reasoning dalam sistem rekomendasi destinasi wisata. Diharapkan aplikasi ini dapat membantu pengguna memperoleh informasi dan menentukan pilihan destinasi wisata di Kabupaten Ponorogo berdasarkan preferensi mereka.
+Platform ini diharapkan dapat menjadi sarana informasi sekaligus membantu wisatawan menentukan tujuan perjalanan ketika menjelajahi Kabupaten Ponorogo.
 
 ---
 
-Rona Ponorogo — Jelajahi wisata, temukan cerita, kenali Ponorogo.
+<p align="center">Rona Ponorogo
+
+Jelajahi wisata, temukan cerita, kenali Ponorogo.
+
+</p>
